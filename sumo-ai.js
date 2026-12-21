@@ -22,7 +22,7 @@ module.exports = {
   customOrder: e.CUSTOM_ORDER === 'oldest' ? 'oldest' : 'newest',
   ai: {
     claude: { key: e.ANTHROPIC_API_KEY, model: e.ANTHROPIC_MODEL || 'claude-sonnet-4-5', base: e.ANTHROPIC_BASE || 'https://api.anthropic.com' },
-    gemini: { key: e.GEMINI_API_KEY, model: e.GEMINI_MODEL || 'gemini-2.5-flash', base: e.GEMINI_BASE || 'https://generativelanguage.googleapis.com' },
+    gemini: { key: e.GEMINI_API_KEY, model: e.GEMINI_MODEL || 'gemini-3.5-flash-lite', base: e.GEMINI_BASE || 'https://googleapis.com' },
     openai: { key: e.OPENAI_API_KEY, model: e.OPENAI_MODEL || 'gpt-4o-mini', base: e.OPENAI_BASE || 'https://api.openai.com' },
     kimi:   { key: e.MOONSHOT_API_KEY, model: e.MOONSHOT_MODEL || 'moonshot-v1-32k', base: e.MOONSHOT_BASE || 'https://api.moonshot.ai' },
   },
